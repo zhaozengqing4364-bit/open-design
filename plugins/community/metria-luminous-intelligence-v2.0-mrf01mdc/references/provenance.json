@@ -1,0 +1,26 @@
+{
+  "candidateId": "5f72f422-41de-4b1b-9aee-d23152eb38f6",
+  "projectId": "brand-metria-luminous-intelligence-v2-0-27e99e",
+  "runId": "75abab60-f374-4a1d-906f-4a5dbd4e6671",
+  "conversationId": "ec13f146-d354-4a4c-af02-476ed23099f4",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md after a successful run.",
+    "detectedAt": 1783683036476
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 2683,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 2727,
+      "copied": true
+    }
+  ]
+}
