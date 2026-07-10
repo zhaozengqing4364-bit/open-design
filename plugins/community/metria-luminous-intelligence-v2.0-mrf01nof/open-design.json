@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "metria-luminous-intelligence-v2.0-mrf01nof",
+  "title": "Metria Luminous Intelligence V2.0｜衡序·曜智",
+  "version": "0.1.0",
+  "description": "这是已注册设计系统 `user:metria-luminous-intelligence-v2-0` 的增强包。本项目在原有 brand extraction 结果上增量更新，不创建第二个设计系统。",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
